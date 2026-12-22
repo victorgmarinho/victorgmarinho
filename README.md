@@ -3,9 +3,7 @@
 
 **`Software Developer`**
 
-Sou desenvolvedor de software de Manacapuru, Amazonas, Brasil, com experiência em projetos acadêmicos e pessoais de desenvolvimento web e jogos digitais.
-
-Tenho interesse em engenharia de software, desenvolvimento de aplicações web e criação de soluções digitais.
+Sou desenvolvedor de software com experiência em projetos acadêmicos e pessoais de desenvolvimento web e jogos digitais.
 
 ---
 
@@ -27,8 +25,6 @@ Tenho interesse em engenharia de software, desenvolvimento de aplicações web e
 ### Current Focus
 
 - Web Development
-- Software Engineering
-- Software Architecture
 
 ---
 
