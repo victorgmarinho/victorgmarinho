@@ -3,7 +3,7 @@
 
 **`Software Developer`**
 
-Sou desenvolvedor de software com experiência em projetos acadêmicos e pessoais de desenvolvimento web e jogos digitais.
+Sou desenvolvedor de software com formação técnica em Programação de Jogos Digitais pelo IFAM e experiência em projetos acadêmicos e pessoais de desenvolvimento web e jogos digitais.
 
 ---
 
